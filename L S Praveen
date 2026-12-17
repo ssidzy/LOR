@@ -1,6 +1,6 @@
 [M. S. RAMAIAH UNIVERSITY OF APPLIED SCIENCES LETTERHEAD]
 
-Date: 
+[DD Month YYYY]
 
 Dear Members of the Admissions Committee,
 
@@ -8,11 +8,11 @@ It is a pleasure to write for Siddarth S, who studied in our Department of Elect
 
 That project, an Automatic Fruit Plucking Robot, is what I remember him for. A Raspberry Pi read a live camera feed, picked out ripe fruit by colour using OpenCV, and drove the servo motors of the arm through a PCA9685 PWM driver over I2C to pluck it. Siddarth led the team of four students and wrote most of the servo control code. He was also the one who kept proposing ways to make the colour detection faster and more dependable.
 
-I remember the first trial in the lab well. The detection worked, but the arm would not settle. It kept twitching back and forth around the fruit, and under the lab's tube lights the colour thresholds drifted enough to make it worse. Many students would have simply slowed the servo down and called it done. Siddarth went back to what he had learned in Control Systems and added a dead-band around the target position, so that the arm stopped reacting to very small errors. He then retuned the HSV thresholds and reduced the frame resolution so that the Raspberry Pi could keep up in real time. The next demonstration ran smoothly. The change was small, but he found it by thinking through how the controller and the camera interacted rather than by guesswork, and that is what I look for in a student who wants to work in embedded systems.
+I remember the first trial in the lab well. The detection worked, but the arm would not settle. It kept twitching back and forth around the fruit, and under the lab's tube lights the colour thresholds drifted enough to make it worse. Many students would have simply slowed the servo down and called it done. Siddarth went back to what he had learned in Control Systems and added a dead-band around the target position, so that the arm stopped reacting to very small errors. He then retuned the HSV thresholds and reduced the frame resolution so that the Raspberry Pi could keep up in real time. The next demonstration ran smoothly. The change was small, but he found it by thinking through how the controller and the camera interacted rather than by guesswork.
 
-In 2020 he was also part of a five-member team in the Smart India Hackathon. They took up a DRDO problem statement for a wearable strap for soldiers that had to track GPS location and vital body parameters, raise SOS alerts and pass data over a mobile ad hoc network, falling back to a public network only in an emergency. Their team was selected at the university level. It was a serious attempt at a problem with real limits on power, communication and reliability, and it told me that he was drawn to exactly the kind of constraints embedded engineers deal with every day.
+In 2020 he was also part of a five-member team in the Smart India Hackathon, working on a DRDO problem statement for a wearable soldier strap that tracked GPS location and vital parameters and sent SOS alerts over a mobile ad hoc network. The team was selected at the university level.
 
-In my classes he was attentive and asked useful questions, particularly in Embedded Systems, where he liked to connect what we discussed on the board with what actually happens on the hardware. He also looked for exposure beyond the syllabus, and completed a short internship at Bosch Rexroth on industrial drives and control systems. Among his classmates he led quietly and shared the credit easily. Of the students I taught in his batch, he is one of the few I would point to as genuinely suited to embedded systems work.
+In my classes he was attentive and asked useful questions, particularly in Embedded Systems, where he liked to connect what we discussed on the board with what actually happens on the hardware. I understand he also completed a short internship at Bosch Rexroth on industrial drives and control systems. Among his classmates he led quietly and shared the credit easily. [He was among the top ___ students of his batch.] Of the students I taught in his batch, I would point to him as genuinely suited to embedded systems work.
 
 I am glad to see him return to electronics and embedded systems for his Master's studies, and I recommend him with confidence. Please feel free to contact me at [official university email] if you need anything further.
 
@@ -24,8 +24,7 @@ Dr. Praveen L S
 Assistant Professor, Department of Electronics and Communication Engineering
 Faculty of Engineering and Technology
 M. S. Ramaiah University of Applied Sciences, Bengaluru
-Email: 
-
-Phone:
+Email: [official university email]
+Phone: [phone number]
 
 [University seal]
