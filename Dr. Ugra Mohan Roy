@@ -1,0 +1,34 @@
+[M. S. RAMAIAH UNIVERSITY OF APPLIED SCIENCES LETTERHEAD]
+
+Date: 
+
+Dear Members of the Admissions Committee,
+
+Subject: Recommendation for Mr. Siddarth S, applicant to the Master's programme in Engineering
+
+I am writing in support of Siddarth's application. I have known him since his second year (2018) in the B.Tech programme in Electronics and Communication Engineering at M. S. Ramaiah University of Applied Sciences (MSRUAS), first as his teacher and later as the supervisor of his final year project. Our association did not end when he graduated in 2021. He continued to work with me for more than a year afterwards to bring that project to publication.
+
+I taught Siddarth Electronic Board Design and Electromagnetic Theory, and took his batch for the Electronic Circuits, Digital Circuits, and Microcontroller laboratories. Electromagnetic Theory is a subject many students only try to get through. Siddarth was one of the few who came back with questions about why a result held and not only how to apply it. In the laboratory he was at ease with hardware. He read datasheets carefully, wired his own circuits, and debugged them on the bench before asking for help, which is the habit I most want to see in a student who intends to work with hardware.
+
+That ease with hardware carried over outside the curriculum. For Aadhya 2020, our university's inter-collegiate technical festival, he was a core member of the organising committee for the circuit-design and hardware-prototyping competitions. He coordinated the lab logistics and put together the analog and digital breadboard debugging challenges for the competing teams. Setting a debugging challenge for others is harder than solving one, because it requires knowing exactly how a circuit can fail.
+
+His final year project, carried out under my supervision in 2020-21, was a real-time system to detect pressure ulcers and stress in bedridden patients. The system measures the electrical impedance of the skin, the principle behind galvanic skin response sensing, to separate healthy skin from the early stages of ulcer formation, and it reports the risk to caregivers through an Android application. Siddarth led a team of five students. Apart from coordinating the work, he took on the part I considered the hardest: deciding where the impedance of normal skin ends and where the readings for each stage of ulcer formation begin. These readings are not clean. They change from one person to another and with the condition of the skin surface, so a single threshold taken from the literature does not hold up. He went through the readings repeatedly, compared them with published values, and refined the decision boundaries until the classification was reliable enough to demonstrate. It would have been easy to stop at a threshold that looked right on a few samples. He did not, and that is what separates a careful experimenter from a student who is only completing a project. The project was awarded an 'O' (Outstanding, 90-100) grade, the highest grade in our evaluation scheme.
+
+After graduation, Siddarth chose to stay with the work and turn it into a research paper. Over the following year he rewrote the manuscript, revisited parts of the analysis, and handled the revisions patiently. The paper, "Design of a Real-time Pressure Ulcer and Stress Detection System for the Bedridden Patient", was accepted at the 2022 IEEE International Conference on Disruptive Technologies for Multi-Disciplinary Research and Applications (CENTCON), held from 22 to 24 December 2022, and is published on IEEE Xplore (DOI: 10.1109/CENTCON56610.2022.10051282). Siddarth presented the paper at the conference himself. Few students stay with a project once their degree is complete and no marks depend on it. That he did tells me a good deal about how he works.
+
+Among the undergraduate students whose projects I have supervised, he stands out for his persistence and for the care he brings to experimental work. With his grounding in the subject, his experience with sensing hardware, and his willingness to take a research problem all the way to publication, I believe he is well prepared for a demanding Master's programme. I recommend him strongly.
+
+I would be glad to provide any further information. I can be reached at [official university email] or [phone number].
+
+Yours sincerely,
+
+[Signature]
+
+Dr. Ugra Mohan Roy
+Assistant Professor, Department of Electronics and Communication Engineering
+Faculty of Engineering and Technology
+M. S. Ramaiah University of Applied Sciences, Bengaluru
+Email: 
+Phone: 
+
+[University seal]
