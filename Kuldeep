@@ -1,0 +1,33 @@
+[APEXON LETTERHEAD]
+
+Date: 
+
+Dear Members of the Admissions Committee,
+
+I am Principal Architect in Digital Engineering at Apexon, and I have been Siddarth S's reporting manager since July 2025. From April 2024 to July 2025, he reported to Ajesh Issac, who has since left the company. Since taking over, I have worked closely with Siddarth day to day, and I have reviewed his earlier deliverables through our handover and project records. I am pleased to support his application for a Master's degree in [Programme Name].
+
+Siddarth joined Apexon in April 2024 as Engineer 1 - Embedded C/C++. His main project was the firmware for a smart adjustable bed for an international client, built around a Nordic nRF52840 for Bluetooth Low Energy and a GD32 microcontroller for motor control. [Project period: ___.] He owned the parts with the highest risk: over-the-air updates through the bootloader, the SPI link between the two controllers, the encrypted BLE control path, and the state machine handling concurrent commands from the mobile app. A mistake in a bootloader can leave a device unrecoverable in the field, and the way he designed and tested this part shows he treated it with exactly that level of care. The firmware was delivered on schedule.
+
+He also got a language model running entirely on-device for a portable medical application, on an ARM Cortex-A72 board. The model maps symptoms reported by a patient to likely conditions and suggestions. He fine-tuned Microsoft's Phi-3 on open-source medical datasets, quantised it to 4-bit, and ran it with llama.cpp. With no cloud to fall back on, the model had to fit the memory and compute budget of the board, which meant understanding its architecture rather than only how to call it. The result was demonstrated to our CEO and presented at a company all-hands. This kind of work, where machine learning has to run on constrained embedded hardware, is where his embedded background is most useful.
+
+From my own work with him since July 2025, what I value most is how he handles ownership. He takes a problem from start to finish, tells me about risks and blockers early without being asked, and carries his part through to a secure, released build without needing reminders. In embedded work, a loose end tends to show up later in the field, so this matters. I would hand him an unfamiliar problem without detailed instructions.
+
+Siddarth has the practical grounding and discipline to get the most out of advanced study in electronics and embedded systems, and I believe a Master's degree is the right next step for him. I support his application without reservation.
+
+You are welcome to contact me at kuldeepsinh.kumpavat@apexon.com or [phone number] for any further information.
+
+Sincerely,
+
+
+
+[Signature]
+
+Kuldeepsinh Kumpavat
+Principal Architect, Digital Engineering
+Apexon
+[Apexon office address, City]
+Email: kuldeepsinh.kumpavat@apexon.com
+
+Phone: [phone number]
+
+[Company seal, if available]
